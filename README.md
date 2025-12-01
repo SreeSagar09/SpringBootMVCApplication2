@@ -1,0 +1,1 @@
+A Program to show how to configure view by using ModelAndView class:

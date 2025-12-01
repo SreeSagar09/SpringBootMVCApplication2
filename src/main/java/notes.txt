@@ -1,0 +1,10 @@
+A Program to show how to configure view by using ModelAndView class:
+Programs:
+* SpringBootMVCApplication2Application.java
+* AppController.java
+Notes:
+Output:
+http://localhost:8080/SpringBootMVCApplication2/app/homePage
+http://localhost:8080/SpringBootMVCApplication2/app/page1
+http://localhost:8080/SpringBootMVCApplication2/app/page2
+http://localhost:8080/SpringBootMVCApplication2/app/page3
